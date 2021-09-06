@@ -10,6 +10,6 @@
 ![Nafnspjaldið](https://github.com/valdaska21/VESM1VS05AU/blob/main/Nafnspjald.svg)
 
 ### Arduino boxið mitt, Blueprintið
-####
+#### Hér notaði ég box maker extension, hermdi svo bara eftir kennaranum. Ég setti png snið a logoinu mínu svo það væri ekki skorið í gegn.
 ![Boxið](https://github.com/valdaska21/VESM1VS05AU/blob/main/Boxi%C3%B0_2.svg)
 
