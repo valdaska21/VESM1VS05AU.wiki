@@ -1,4 +1,4 @@
-##Verkefni 4 Simon says
+## Verkefni 4 Simon says
 
 ### Myndband af simon says dótinu
 ![Myndband af Simon says dótinu](https://github.com/valdaska21/VESM1VS05AU/blob/main/simonsaysdot_small.mp4)
