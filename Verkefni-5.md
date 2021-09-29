@@ -1,4 +1,11 @@
 ### 5.1 Mótorar og hreyfingar.
 #### Svör
 1. Servó mótorar eru sérhæfðir DC gírmótorar með innbyggðu stjórnborði sem krefst merkis frá örstýringu. Flestir servóa mótorar hafa takmarkaðan snúning og hægt er að beina þeim til að fara í mjög nákvæma stöðu. Hins vegar eru til stöðug snúnings servó sem geta ekki færst í nákvæma stöðu, en hægt er að forrita það með tilliti til hraða. Þú getur greint servó mótor vegna þess að hann er kassalíkur og hefur gírlíkan hlut fest við skaftið.
+
 2. Með því að svissa tengingum.
+
+### 5.2 Servo mótors.
+#### Svör
+1. 
+2. Knob kóðinn Myndband
+
