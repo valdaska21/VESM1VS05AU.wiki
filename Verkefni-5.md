@@ -6,6 +6,10 @@
 
 ### 5.2 Servo mótors.
 #### Svör
-1. 
-2. Knob kóðinn Myndband
+1.
+- Sweep kóðinn: [Sweep Kóðinn](https://www.example.com)
+- Myndband
+2.
+- Knob kóðinn 
+- Myndband
 
