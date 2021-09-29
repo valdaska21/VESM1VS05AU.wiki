@@ -23,15 +23,12 @@
 
 ### 5.4 Skrefamótorar (e. stepper motors)
 **Svör**
-- 
-- 
-- 
-- 
+- [Stepper motor kóðinn](https://github.com/valdaska21/VESM1VS05AU/blob/main/Steppermotor.ino)
+- [Stepper motor myndband](https://github.com/valdaska21/VESM1VS05AU/blob/main/Steppermotor_Compressed.mp4)
 
 ### 5.5
 **Svör**
 1. Free current: Magn straumsins sem mótor dregur þegar hann er án álags.
-2. Stall current: Magn af straum sem mótor dregur þegar hann er stöðvaður.
-2. 
+2. Stall current: Magn af straum sem mótor dregur þegar hann er stöðvaður. 
 
 ### 5.6
