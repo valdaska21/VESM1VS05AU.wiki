@@ -21,3 +21,9 @@
 
 3. Rafmótorþéttir er tæki sem geymir fyrst, losar síðan rafmagnshleðslu til að koma rafmótor í gang (þétti í gangi) eða láta hann snúast (keyra þétti) - rafmagnshleðsla eða hugsanleg orka sem geymd er í þéttinum er notuð til að gefa kraftaukning fyrir mótorinn til að hjálpa honum að sigrast á tregðu - að byrja að snúast. 
 
+### 5.4 Skrefamótorar (e. stepper motors)
+**Svör**
+- 
+- 
+- 
+- 
