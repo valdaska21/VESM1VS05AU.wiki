@@ -15,7 +15,7 @@
 
 ### 5.3 Rafþéttar (e. capasitors)
 **Svör**
-1. 
-2. 
-3. 
+1. Munurinn á rafhlöðu og rafþétti er að rafhlaða geymir hleðslu í formi efnaorku og breytist í raforku en rafþéttir er íhlutur sem geymir rafmagn og hleður því síðan aftur í hringrásina þegar spenna lækkar.
+2. Polarized(PD) rafþétti er með jákvæða leiðslu sem þarf að tengja við afl og neikvæðri leiðslu sem þarf að tengjast jörðu. Non-Polarized(NPD) þéttir geta verið tengdir á hvaða hátt sem er.
+3. Rafmótorþéttir er tæki sem geymir fyrst, losar síðan rafmagnshleðslu til að koma rafmótor í gang (þétti í gangi) eða láta hann snúast (keyra þétti) - rafmagnshleðsla eða hugsanleg orka sem geymd er í þéttinum er notuð til að gefa kraftaukning fyrir mótorinn til að hjálpa honum að sigrast á tregðu - að byrja að snúast. 
 
