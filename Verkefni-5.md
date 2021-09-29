@@ -52,3 +52,25 @@
 - Hver er þvermál öxuls?
 
 *S: 2mm*
+
+### 5.7
+**Svör**
+Snúningsvægi/tog (Torque): Kraftur sem beinist í hring (snúa hlut) er þekktur sem tog. Tog(Torque) er snúningskraftur. Ef togi er að snúast um hlut mun hluturinn búa til línulegan kraft við brún hans. Í tilviki hjóls sem snýst á jörðu skapar togi á hjólásnum línulegan kraft í brún hjólbarðans þar sem það snertir jörðina. Þannig skilgreinir maður tog, línulegan kraft við brún hrings. Tog er lýst með stærð kraftsins margfaldað með fjarlægðinni frá miðju snúnings (kraftur x fjarlægð = tog). Tog er mælt í krafteiningum*fjarlægð, svo sem tommupundum Newton-metra.
+
+### 5.8
+**Svör**
+0,5*0.1= 0.05 Nm
+
+### 5.9
+**Svör**
+20kg
+
+### 5.10
+**Svör**
+1. 60/12=5 5*1nm=5 Svarið er:**5 Nm**
+2. 40 rpm (Snúningshraði)
+
+### 5.11
+**Svör**
+Straumur og togálag eru í réttu hlutfalli. Meira togiálag þýðir meiri straumdráttur en straumur og snúningshraði er öfugur. Því hraðar sem mótorinn snýst, því minni straumu dregur hann.
+
