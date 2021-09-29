@@ -7,9 +7,9 @@
 ### 5.2 Servo mótors.
 #### Svör
 1.
-- [Sweep kóðinn](https://www.example.com)
-- [Sweep kóðinn myndband](https://www.example.com)
+- [Sweep kóðinn](https://github.com/valdaska21/VESM1VS05AU/blob/Verkefni_5/Sweep_kodi.ino)
+- [Sweep kóðinn myndband](https://github.com/valdaska21/VESM1VS05AU/blob/Verkefni_5/Sweep_Compressed.mp4)
 2.
-- [Knob kóðinn]() 
-- [Knob Kóðinn myndband]()
+- [Knob kóðinn](https://github.com/valdaska21/VESM1VS05AU/blob/Verkefni_5/Knob_kodi.ino) 
+- [Knob Kóðinn myndband](https://github.com/valdaska21/VESM1VS05AU/blob/Verkefni_5/Knob_kodinn_braudbretti_compressed.mp4)
 
