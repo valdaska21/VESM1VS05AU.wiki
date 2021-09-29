@@ -34,12 +34,12 @@
 ### 5.6
 **Svör**
 - Á hvaða spennusviði vinnur hann?
-S: Spenna 3 - 12 Volt
+*S: Spenna 3 - 12 Volt*
 - Hver er hámarkssnúningshraði RPM (m.v. 6V)?
-S: 6 V laushraði 11.500 snúninga á mínútu
+*S: 6 V laushraði 11.500 snúninga á mínútu*
 - Hver er lausagangs straumur (free run current) við 6V?
-S: Frjálsi straumurinn 70 mA
+*S: Frjálsi straumurinn 70 mA*
 - Hver er hámarksstraumur (stall current) við 6V?
-S:Hámarksstraumur (6V): 800 mA
+*S:Hámarksstraumur (6V): 800 mA*
 - Hver er þvermál öxuls?
-S: 2mm
+*S: 2mm*
