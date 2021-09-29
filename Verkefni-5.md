@@ -13,3 +13,9 @@
 - [Knob kóðinn](https://github.com/valdaska21/VESM1VS05AU/blob/Verkefni_5/Knob_kodi.ino) 
 - [Knob Kóðinn myndband](https://github.com/valdaska21/VESM1VS05AU/blob/Verkefni_5/Knob_kodinn_braudbretti_compressed.mp4)
 
+### 5.3 Rafþéttar (e. capasitors)
+#### Svör
+1. 
+2. 
+3. 
+
